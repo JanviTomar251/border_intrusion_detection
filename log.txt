@@ -1,0 +1,9 @@
+Intrusion detected
+Intrusion detected
+Intrusion detected
+Intrusion detected
+Intrusion detected
+Intrusion detected
+Intrusion detected
+2026-04-27_23-15-34 | ID:1 | HIGH ⚠️ | Score:4 | Zone:HIGH
+2026-04-27_23-19-21 | ID:1 | HIGH ⚠️ | Score:4 | Zone:HIGH

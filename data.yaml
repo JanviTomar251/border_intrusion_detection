@@ -1,0 +1,7 @@
+train: dataset/train/images
+
+nc: 1
+
+names:
+  0: person
+  1: weapon
